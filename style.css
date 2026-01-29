@@ -1,0 +1,335 @@
+/* ================================================= ================= 
+   1. CONFIGURACIÓN GLOBAL Y VARIABLES
+   ================================================= ================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #2fb99d;      /* Verde */
+  --secondary-1: #fd658d;  /* Rosa */
+  --secondary-2: #f5d165;  /* Amarillo */
+  --bg-body: #f8f8f8;      
+  --dark: #333;            
+  --gray: #777;
+  --font: 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--dark);
+  background-color: var(--bg-body); 
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 100px 0;
+}
+
+section h2 {
+  font-size: 32px;
+  color: var(--primary);
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+/* ================================================= ================= 
+   2. Header
+   ================================================= ================= */
+header {
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 { font-size: 26px; color: var(--primary); }
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: var(--dark);      
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+header nav ul li a:hover { color: var(--primary); }
+
+/* ================================================= ================= 
+   3. Seccion. Presentación
+   ================================================= ================= */
+#presentacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 20px 100px;
+}
+
+.job-title {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+#presentacion h2 {
+  font-size: 50px;
+  white-space: nowrap;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+#presentacion img {
+  width: 380px;
+  height: 380px;
+}
+
+#presentacion .btn-hero {
+  display: inline-block;
+  padding: 14px 35px;
+  background-color: var(--primary);
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#presentacion .btn-hero:hover {
+  background-color: var(--dark);
+}
+
+/* ================================================= ================= 
+   4. Seccion. Sobre mí
+   ================================================= ================= */
+#sobre-mi {
+  display: grid;
+  grid-template-areas: "titulo titulo" "foto info";
+  grid-template-columns: 450px 1fr;
+  column-gap: 60px;
+  align-items: center;
+}
+
+#sobre-mi h2 { grid-area: titulo; text-align: left; }
+#sobre-mi img { grid-area: foto; width: 100%; border-radius: 15px; }
+#sobre-mi article { grid-area: info; }
+
+#sobre-mi h3 { font-size: 22px; font-weight: 700; margin-bottom: 15px; }
+
+#sobre-mi dl {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+#sobre-mi dt { font-weight: 700; }
+
+#sobre-mi .btn-cv {
+  display: inline-block;
+  padding: 14px 35px;
+  background-color: var(--primary);
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#sobre-mi .btn-cv:hover {
+  background-color: var(--dark);
+}
+
+/* ================================================= ================= 
+   5. Sección. Servicios
+   ================================================= ================= */
+.services {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.services article {
+  padding: 40px 30px;
+  border-radius: 20px;
+  color: #fff; 
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.services article h3 { font-weight: 700; margin-bottom: 15px; }
+
+.services li:nth-child(1) article { background-color: var(--secondary-1); } 
+.services li:nth-child(2) article { background-color: var(--secondary-2); color: var(--dark); } 
+.services li:nth-child(3) article { background-color: var(--primary); }     
+.services li:nth-child(4) article { background-color: var(--primary); }     
+.services li:nth-child(5) article { background-color: var(--secondary-1); } 
+.services li:nth-child(6) article { background-color: var(--secondary-2); color: var(--dark); } 
+
+/* ================================================= ================= 
+   6. Seccion. Skills
+   ================================================= ================= */
+/* 6. Seccion. Skills */
+#skills ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 60px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 12px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  margin-top: 8px;
+  overflow: hidden; 
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 10px;
+}
+
+#skills li:nth-child(1) .progress-bar,
+#skills li:nth-child(2) .progress-bar { background-color: var(--secondary-1); }
+#skills li:nth-child(3) .progress-bar,
+#skills li:nth-child(4) .progress-bar { background-color: var(--secondary-2); }
+#skills li:nth-child(5) .progress-bar,
+#skills li:nth-child(6) .progress-bar { background-color: var(--primary); }
+/* ================================================= ================= 
+   7. Seccion. Portfolio
+   ================================================= ================= */
+.portfolio-filters {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.portfolio-filters li.active {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 8px 25px;
+  border-radius: 50px;
+}
+
+#portfolio ul:not(.portfolio-filters) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  list-style: none;
+}
+
+#portfolio figure {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+#portfolio img { width: 100%; height: auto; }
+
+
+
+/* ================================================= ================= 
+   8. FOOTER
+   ================================================= ================= */
+footer {
+  text-align: center;
+  padding: 60px 0;
+  border-top: 1px solid #ddd;
+}
+
+/* =============================
+   RESPONSIVE DESIGN
+   ============================= */
+
+/* TABLET (Hasta 1000px) */
+@media (width <= 1000px) {
+  header, main, footer {
+    padding: 0 20px;
+  }
+
+  #presentacion {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  #presentacion h2 {
+    font-size: 38px;
+    white-space: normal; 
+  }
+
+  #sobre-mi {
+    grid-template-columns: 1fr; 
+    grid-template-areas:
+      "titulo"
+      "foto"
+      "info";
+    gap: 30px;
+  }
+
+  .services, 
+  #portfolio ul:not(.portfolio-filters) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MÓVIL (Hasta 700px) */
+@media (width <= 700px) {
+  section {
+    padding: 50px 20px;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  #presentacion h2 {
+    font-size: 28px;
+  }
+
+  #presentacion img {
+    width: 200px; 
+    height: auto;
+  }
+
+  .services, 
+  #skills ul, 
+  #portfolio ul:not(.portfolio-filters),
+  #sobre-mi dl {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-filters {
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 10px;
+  }
+
+}
