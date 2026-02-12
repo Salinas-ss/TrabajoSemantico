@@ -15,9 +15,9 @@
         <li><a href="#sobre mi">About</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#">Client</a></li>
-        <li><a href="#">Blog</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="#clients">Client</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -34,7 +34,7 @@
         <a class="btn-hero" download>Download CV</a>
       </div>
       
-      <img src="/img/perfil.png" alt="Perfil" />
+      <img src="/static/img/perfil.png" alt="Perfil" />
     </section>
 
     <!-- Seccion 2. Sobre mí -->
@@ -62,13 +62,61 @@
         </dl>
         <div>
           <a class="btn-cv" download>Download CV</a>
-          <a href="#contact" class="btn-cv">Hire Me</a>
+          <a class="btn-cv">Hire Me</a>
         </div>
       </article>
-        <img src="/img/oficina.png" alt="Trabajo" />
+        <img src="/static/img/oficina.png" alt="Trabajo" />
     </section>
 
-    <!-- Seccion 3. Servicios -->
+    
+  
+
+    <!-- Seccion 3. Skills -->
+    <section id="skills">
+  <div>level of knowledge</div>
+  <h2>My Skills</h2>
+
+  <ul>
+    <li>
+      <span>HTML</span>
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 95%;"></div>
+      </div>
+    </li>
+    <li>
+      <span>CSS</span>
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 85%;"></div>
+      </div>
+    </li>
+    <li>
+      <span>PHP</span>
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 80%;"></div>
+      </div>
+    </li>
+    <li>
+      <span>Angular JS</span>
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 90%;"></div>
+      </div>
+    </li>
+    <li>
+      <span>JavaScript</span>
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 95%;"></div>
+      </div>
+    </li>
+    <li>
+      <span>WordPress</span>
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 70%;"></div>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<!-- Seccion 4. Servicios -->
     <section id="services">
       <div>get support for the services</div>
       <h2>My Services</h2>
@@ -118,51 +166,6 @@
       </ul>
     </section>
 
-    <!-- Seccion 4. Skills -->
-    <section id="skills">
-  <div>level of knowledge</div>
-  <h2>My Skills</h2>
-
-  <ul>
-    <li>
-      <span>HTML</span>
-      <div class="progress-container">
-        <div class="progress-bar" style="width: 95%;"></div>
-      </div>
-    </li>
-    <li>
-      <span>CSS</span>
-      <div class="progress-container">
-        <div class="progress-bar" style="width: 85%;"></div>
-      </div>
-    </li>
-    <li>
-      <span>PHP</span>
-      <div class="progress-container">
-        <div class="progress-bar" style="width: 80%;"></div>
-      </div>
-    </li>
-    <li>
-      <span>Angular JS</span>
-      <div class="progress-container">
-        <div class="progress-bar" style="width: 90%;"></div>
-      </div>
-    </li>
-    <li>
-      <span>JavaScript</span>
-      <div class="progress-container">
-        <div class="progress-bar" style="width: 95%;"></div>
-      </div>
-    </li>
-    <li>
-      <span>WordPress</span>
-      <div class="progress-container">
-        <div class="progress-bar" style="width: 70%;"></div>
-      </div>
-    </li>
-  </ul>
-</section>
-
     <!-- Seccion 5. Portfolio -->
     <section id="portfolio">
       <div>Awesome works and enjoy</div>
@@ -179,55 +182,152 @@
       <ul>
         <li>
           <figure>
-            <img src="/img/portfolio1.png" alt="Web Design Project">
+            <img src="/static/img/portfolio1.png" alt="Web Design Project">
           </figure>
         </li>
         <li>
           <figure>
-            <img src="/img/portfolio2.png" alt="Mobile Design Project">
+            <img src="/static/img/portfolio2.png" alt="Mobile Design Project">
           </figure>
         </li>
         <li>
           <figure>
-            <img src="/img/portfolio3.png" alt="Graphic Design Project">
+            <img src="/static/img/portfolio3.png" alt="Graphic Design Project">
           </figure>
         </li>
         <li>
           <figure>
-            <img src="/img/portfolio4.png" alt="Web Development Project">
+            <img src="/static/img/portfolio4.png" alt="Web Development Project">
           </figure>
         </li>
         <li>
           <figure>
-            <img src="/img/portfolio5.png" alt="App Design Project">
+            <img src="/static/img/portfolio5.png" alt="App Design Project">
           </figure>
         </li>
         <li>
           <figure>
-            <img src="/img/portfolio6.png" alt="Branding Project">
+            <img src="/static/img/portfolio6.png" alt="Branding Project">
           </figure>
         </li>
       </ul>
     </section>
 
-    <!-- Seccion 6 Cliente -->
+    <section id="clients">
+      <div>What clients think about me</div>
+      <h2>Clients Say</h2>
+      
+      <div class="clients-grid">
+        <article>
+          <header>
+            <img src="/static/img/cliente1.png" alt="Cliente 1" class="cliente">
+            <div>
+              <h4>John Doe,</h4>
+              <span>CEO Management</span>
+            </div>
+            <img src="/static/img/comilla.png" alt="comilla" class="comilla">
+          </header>
+          <p>"In a professional context it often happens that private or corporate clients corder a publication to be made.In a professional context it often happens that private or corporate clients corder a publication to be made."</p>
+        </article>
 
+        <article>
+          <header>
+            <img src="/static/img/cliente2.png" alt="Cliente 2" class="cliente">
+            <div>
+              <h4>Mary Jane</h4>
+              <span>Marketing Head</span>
+            </div>
+            <img src="/static/img/comilla.png" alt="comilla" class="comilla">
+          </header>
+          <p>"In a professional context it often happens that private or corporate clients corder a publication to be made.In a professional context it often happens that private or corporate clients corder a publication to be made."</p>
+        </article>
+      </div>
+    </section>
 
+    <section id="blog">
+      <div>Check out my blog Post</div>
+      <h2>Latest Blog</h2>
 
+      <div class="blog-grid">
+        <article>
+          <figure>
+            <img src="/static/img/blog1.png" alt="Blog 1">
+          </figure>
+          <div>
+            <h3>Be your Best Version</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidubt ut laoreet dolore.</p>
+            <a href="#">Read More...</a>
+          </div>
+        </article>
 
+        <article>
+          <figure>
+            <img src="/static/img/blog2.png" alt="Blog 2">
+          </figure>
+          <div>
+            <h3>5 Tips in UI/UX Web Design</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidubt ut laoreet dolore.</p>
+            <a href="#">Read More...</a>
+          </div>
+        </article>
 
+        <article>
+          <figure>
+            <img src="/static/img/blog3.png" alt="Blog 3">
+          </figure>
+          <div>
+            <h3>Write Your Dreams</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidubt ut laoreet dolore.</p>
+            <a href="#">Read More...</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <section id="contact">
+      <div>Feel free to contact me any time</div>
+      <h2>Get in Touch</h2>
 
-    <!-- Seccion 7. Blog  -->
+      <div class="mapa">
+        <img src="/static/img/map.png" alt="maps">
+      </div>
 
+      <div class="datos-fila">
+        <div class="datos-jessie">
+          <img src="/static/img/telefono.png" alt="telefono">
+          <div>
+            <h4>Call Us On</h4>
+            <p>+123 456 7890</p>
+          </div>
+        </div>
 
+        <div class="datos-jessie">
+          <img src="/static/img/localizacion.png" alt="localizacion">
+          <div>
+            <h4>Visit Office</h4>
+            <p>24 Street, New York, United State.</p>
+          </div>
+        </div>
 
+        <div class="datos-jessie">
+          <img src="/static/img/email.png" alt="email">
+          <div>
+            <h4>Email Us At</h4>
+            <p>sample@uone.com</p>
+          </div>
+        </div>
+      </div>
 
-
-    
-    <!-- Seccion 8. Contacto -->
-    
-
+      <form class="formulario">
+        <div class="formulario-fila">
+          <input type="text" placeholder="Your Name*" >
+          <input type="email" placeholder="Your Email*" >
+        </div>
+        <input type="text" placeholder="Subject">
+        <textarea placeholder="Your Message..." rows="6"></textarea>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </section>
   </main>
 
   <footer>
